@@ -2,4 +2,4 @@
 
 ##text##
 
-[[Link Text|WikiPage]]
+[[Link Text]]
