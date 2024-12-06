@@ -1,1 +1,2 @@
 == AMICI
+<color>black</color>
