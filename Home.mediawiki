@@ -1,5 +1,5 @@
 == Level 2 ==
 
-{{highlight|dono}}
+{{highlight|text|red}}
 
 [[Link Text|WikiPage]]
