@@ -1,2 +1,2 @@
 == AMICI
-<back:[[yellow]]>armir</back>
+<back:[[<back:[[color|yellow]]>>armir</back>
