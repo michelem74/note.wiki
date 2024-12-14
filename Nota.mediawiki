@@ -11,7 +11,8 @@
 == Running Code ==
 
 {{Highlight round}}
- When you click the '''Render''' button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
+
+When you click the '''Render''' button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
 
 <div class="cell">
 
