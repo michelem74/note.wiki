@@ -1,0 +1,14 @@
+h2(#quarto). Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see "Quarto":https://quarto.org.
+
+h2(#running-code). Running Code
+
+<div class="column-margin">
+
+We know from _the first fundamental theorem of calculus_ that for <span class="math">x</span> in <span class="math">[a, b]</span>:
+
+<span class="math">\frac{d}{dx}\left( \int_{a}^{x} f(u)\,du\right)=f(x).</span>
+
+
+</div>
