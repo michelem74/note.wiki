@@ -1,4 +1,6 @@
-__TOC__
+= Libro =
+
+{{Horizontal TOC}}
 
 <span id="quarto"></span>
 == Quarto ==
@@ -34,3 +36,5 @@ You can add options to executable code like this
 The <code>echo: false</code> option disables the printing of code (only output is displayed).
 
 <math display="block">\frac{d}{dx}\left( \int_{a}^{x} f(u)\,du\right)=f(x).</math>
+
+[[Help:Section#Section linking|Section linking]]
