@@ -39,4 +39,5 @@ The <code>echo: false</code> option disables the printing of code (only output i
 
 <math display="block">\frac{d}{dx}\left( \int_{a}^{x} f(u)\,du\right)=f(x).</math>
 
-[[Help:Section#Section linking|Section linking]]
+Link to [[wikipage]]
+[[link_address|link text]]
